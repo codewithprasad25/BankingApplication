@@ -12,7 +12,7 @@ public class Main{
 
         HDFCAccount.rateOfInterest = 8;
 
-        BankAccount account = new SBIAccount(1000, "1234", "prasad");
+        BankAccount account = new SBIAccount(1000, "14", "prasad");
 
         System.out.println(account.accountNumber());
 
